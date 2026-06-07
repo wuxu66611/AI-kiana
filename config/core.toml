@@ -1,0 +1,19 @@
+[core]
+bot_name = "Kiana"
+display_name = "琪亚娜·卡斯兰娜"
+version = "1.0.0"
+
+[llm]
+provider = "dashscope"
+model = "qwen-plus"
+temperature = 0.85
+top_p = 0.9
+max_tokens = 2000
+
+[personality]
+name = "琪亚娜·卡斯兰娜"
+character_file = "characters/kiana.json"
+
+[training]
+data_dir = "data/training"
+export_format = "jsonl"

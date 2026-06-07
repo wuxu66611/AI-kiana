@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+dist2/
+build/
+build2/
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+venv_gpu/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+
+# Data
+data/history/
+data/audio/
+
+# Models
+models/
+
+# Electron
+desktop/node_modules/
+desktop/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Old git
+.git_old/

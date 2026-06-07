@@ -1,0 +1,88 @@
+{
+  "name": "kiana-desktop",
+  "version": "1.0.0",
+  "description": "琪亚娜·卡斯兰娜 AI 桌面聊天助手",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64",
+    "build:portable": "electron-builder --win portable --x64",
+    "build:nsis": "electron-builder --win nsis --x64",
+    "package": "electron-packager . KianaAI --platform=win32 --arch=x64 --out=dist --overwrite --icon=assets/tray-icon.ico --extra-resource=../main.py --extra-resource=../config --extra-resource=../characters --extra-resource=../managers --extra-resource=../services --extra-resource=../static --extra-resource=../data --extra-resource=../.env --extra-resource=../requirements.txt --prune=false --electronVersion=28.3.3"
+  },
+  "keywords": [
+    "ai",
+    "chatbot",
+    "kiana",
+    "honkai"
+  ],
+  "author": "Kiana Team",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "electron-packager": "^17.1.2"
+  },
+  "build": {
+    "appId": "com.kiana.desktop",
+    "productName": "琪亚娜 AI 聊天助手",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "assets/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "..",
+        "to": "backend",
+        "filter": [
+          "main.py",
+          "characters/**/*",
+          "managers/**/*",
+          "services/**/*",
+          "static/**/*",
+          "data/**/*",
+          ".env",
+          "requirements.txt"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/tray-icon.ico",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "琪亚娜 AI",
+      "installerIcon": "assets/tray-icon.ico",
+      "uninstallerIcon": "assets/tray-icon.ico",
+      "installerHeaderIcon": "assets/tray-icon.ico",
+      "menuCategory": true,
+      "artifactName": "${productName} Setup ${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "${productName} Portable ${version}.${ext}",
+      "unpackDirName": "KianaAI"
+    }
+  }
+}

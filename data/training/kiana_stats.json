@@ -1,0 +1,329 @@
+{
+  "total_lines": 92421,
+  "kiana_lines": 3190,
+  "training_pairs": 2478,
+  "top_roles": {
+    "<unknown>": 18756,
+    "narration": 7737,
+    "芽衣": 4859,
+    "希儿": 3942,
+    "琪亚娜": 3189,
+    "符华": 2564,
+    "布洛妮娅": 2458,
+    "德丽莎": 2091,
+    "松雀": 1970,
+    "爱莉希雅": 1669,
+    "幽兰黛尔": 1537,
+    "薇塔": 1246,
+    "凯文": 1155,
+    "苏莎娜": 1144,
+    "识之律者": 1133,
+    "时雨绮罗": 1113,
+    "爱因斯坦": 1013,
+    "格蕾修": 1009,
+    "奥托": 999,
+    "普罗米修斯": 981
+  },
+  "chapters_with_kiana": [
+    {
+      "chapter_id": 1,
+      "chapter_name": "主线1黄昏、少女、战舰",
+      "count": 36
+    },
+    {
+      "chapter_id": 2,
+      "chapter_name": "主线2梦境中的声音",
+      "count": 111
+    },
+    {
+      "chapter_id": 6,
+      "chapter_name": "主线5雪原重逢",
+      "count": 3
+    },
+    {
+      "chapter_id": 7,
+      "chapter_name": "主线6巴比伦的囚徒",
+      "count": 1
+    },
+    {
+      "chapter_id": 16,
+      "chapter_name": "主线8女王降临-01",
+      "count": 1
+    },
+    {
+      "chapter_id": 26,
+      "chapter_name": "主线11直到深海的尽头-03（第三世界）",
+      "count": 21
+    },
+    {
+      "chapter_id": 28,
+      "chapter_name": "主线11间章虚空之穹，孤独之月",
+      "count": 42
+    },
+    {
+      "chapter_id": 34,
+      "chapter_name": "主线13长夜暗空-01",
+      "count": 8
+    },
+    {
+      "chapter_id": 35,
+      "chapter_name": "主线13支线剧情：长夜迷梦",
+      "count": 15
+    },
+    {
+      "chapter_id": 37,
+      "chapter_name": "主线13长夜暗空-03",
+      "count": 32
+    },
+    {
+      "chapter_id": 38,
+      "chapter_name": "主线14黑暗破晓-01",
+      "count": 30
+    },
+    {
+      "chapter_id": 39,
+      "chapter_name": "主线14黑暗破晓-02",
+      "count": 16
+    },
+    {
+      "chapter_id": 40,
+      "chapter_name": "主线14黑暗破晓-03",
+      "count": 24
+    },
+    {
+      "chapter_id": 42,
+      "chapter_name": "主线14黑暗破晓-05",
+      "count": 1
+    },
+    {
+      "chapter_id": 45,
+      "chapter_name": "主线15迷途沙尘-03",
+      "count": 65
+    },
+    {
+      "chapter_id": 47,
+      "chapter_name": "主线15迷途沙尘-05",
+      "count": 14
+    },
+    {
+      "chapter_id": 50,
+      "chapter_name": "主线15迷途沙尘-08（断章）",
+      "count": 3
+    },
+    {
+      "chapter_id": 51,
+      "chapter_name": "主线16暴雨将至-01",
+      "count": 23
+    },
+    {
+      "chapter_id": 54,
+      "chapter_name": "主线17当雷鸣划破夜空-01",
+      "count": 116
+    },
+    {
+      "chapter_id": 55,
+      "chapter_name": "主线17当雷鸣划破夜空-02",
+      "count": 12
+    },
+    {
+      "chapter_id": 56,
+      "chapter_name": "主线17当雷鸣划破夜空-03",
+      "count": 71
+    },
+    {
+      "chapter_id": 66,
+      "chapter_name": "主线20千年之羽-01",
+      "count": 93
+    },
+    {
+      "chapter_id": 67,
+      "chapter_name": "主线20千年之羽-02",
+      "count": 17
+    },
+    {
+      "chapter_id": 68,
+      "chapter_name": "主线20千年之羽-03",
+      "count": 44
+    },
+    {
+      "chapter_id": 72,
+      "chapter_name": "主线22与我一人-01",
+      "count": 58
+    },
+    {
+      "chapter_id": 73,
+      "chapter_name": "主线22与我一人-02",
+      "count": 3
+    },
+    {
+      "chapter_id": 76,
+      "chapter_name": "主线23一人的剧场-01",
+      "count": 71
+    },
+    {
+      "chapter_id": 77,
+      "chapter_name": "主线23一人的剧场-02",
+      "count": 20
+    },
+    {
+      "chapter_id": 82,
+      "chapter_name": "主线24千人的舞台-02",
+      "count": 116
+    },
+    {
+      "chapter_id": 83,
+      "chapter_name": "主线24千人的舞台-03",
+      "count": 127
+    },
+    {
+      "chapter_id": 84,
+      "chapter_name": "主线25点燃明日的火焰-01",
+      "count": 165
+    },
+    {
+      "chapter_id": 85,
+      "chapter_name": "主线25点燃明日的火焰-02",
+      "count": 120
+    },
+    {
+      "chapter_id": 87,
+      "chapter_name": "主线25点燃明日的火焰-04",
+      "count": 11
+    },
+    {
+      "chapter_id": 95,
+      "chapter_name": "主线26悲剧的诞生-01",
+      "count": 23
+    },
+    {
+      "chapter_id": 97,
+      "chapter_name": "主线26悲剧的诞生-02",
+      "count": 15
+    },
+    {
+      "chapter_id": 98,
+      "chapter_name": "主线26支线剧情：班长的故居",
+      "count": 31
+    },
+    {
+      "chapter_id": 99,
+      "chapter_name": "主线26悲剧的诞生-03",
+      "count": 39
+    },
+    {
+      "chapter_id": 105,
+      "chapter_name": "主线27愚者的黄昏-01蔷薇之约",
+      "count": 1
+    },
+    {
+      "chapter_id": 107,
+      "chapter_name": "主线27愚者的黄昏-03主线：尽付此刻",
+      "count": 52
+    },
+    {
+      "chapter_id": 109,
+      "chapter_name": "主线27愚者的黄昏-05主线：百年孤独",
+      "count": 15
+    },
+    {
+      "chapter_id": 113,
+      "chapter_name": "主线28意志的彼岸-01突破约束之壁",
+      "count": 36
+    },
+    {
+      "chapter_id": 115,
+      "chapter_name": "主线28意志的彼岸-03意志的彼岸",
+      "count": 127
+    },
+    {
+      "chapter_id": 117,
+      "chapter_name": "主线28意志的彼岸-05尾声",
+      "count": 13
+    },
+    {
+      "chapter_id": 134,
+      "chapter_name": "主线31章间章：圣痕计划-01",
+      "count": 12
+    },
+    {
+      "chapter_id": 137,
+      "chapter_name": "主线32世界的止境-02",
+      "count": 177
+    },
+    {
+      "chapter_id": 138,
+      "chapter_name": "主线32世界的止境-03",
+      "count": 235
+    },
+    {
+      "chapter_id": 139,
+      "chapter_name": "主线33以真理之名-01",
+      "count": 100
+    },
+    {
+      "chapter_id": 140,
+      "chapter_name": "主线33以真理之名-02A",
+      "count": 32
+    },
+    {
+      "chapter_id": 141,
+      "chapter_name": "主线33以真理之名-02B",
+      "count": 31
+    },
+    {
+      "chapter_id": 142,
+      "chapter_name": "主线33以真理之名-03",
+      "count": 8
+    },
+    {
+      "chapter_id": 143,
+      "chapter_name": "主线34月之始源与终焉-01",
+      "count": 107
+    },
+    {
+      "chapter_id": 144,
+      "chapter_name": "主线34月之始源与终焉-02",
+      "count": 78
+    },
+    {
+      "chapter_id": 145,
+      "chapter_name": "主线34月之始源与终焉-03",
+      "count": 23
+    },
+    {
+      "chapter_id": 146,
+      "chapter_name": "主线35然后，向着明天-01",
+      "count": 113
+    },
+    {
+      "chapter_id": 147,
+      "chapter_name": "主线35然后，向着明天-02",
+      "count": 203
+    },
+    {
+      "chapter_id": 148,
+      "chapter_name": "主线35然后，向着明天-03",
+      "count": 10
+    },
+    {
+      "chapter_id": 160,
+      "chapter_name": "主线39海的女儿-03",
+      "count": 17
+    },
+    {
+      "chapter_id": 171,
+      "chapter_name": "主线42：绝地天通-02",
+      "count": 6
+    },
+    {
+      "chapter_id": 172,
+      "chapter_name": "主线42：绝地天通-03",
+      "count": 44
+    },
+    {
+      "chapter_id": 173,
+      "chapter_name": "主线43：月所凝望之星",
+      "count": 152
+    }
+  ]
+}

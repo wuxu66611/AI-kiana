@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>琪亚娜·卡斯兰娜 - 悬浮聊天框</title>
+    <link rel="stylesheet" href="/static/css/floating-chat.css">
+</head>
+<body>
+    <!-- 悬浮按钮 -->
+    <div class="float-btn" id="floatBtn" onclick="toggleChat()">
+        <span class="btn-text">Kiana</span>
+        <span class="notification-dot" id="notifDot"></span>
+    </div>
+
+    <!-- 聊天框主体 -->
+    <div class="chat-window" id="chatWindow">
+        <!-- 标题栏 -->
+        <div class="chat-titlebar" id="chatTitlebar">
+            <div class="titlebar-left">
+                <div class="mini-avatar">K</div>
+                <div class="titlebar-info">
+                    <span class="chat-title">琪亚娜·卡斯兰娜</span>
+                    <span class="chat-status">在线</span>
+                </div>
+            </div>
+            <div class="titlebar-actions">
+                <button class="title-btn" onclick="minimizeChat()" title="最小化">─</button>
+                <button class="title-btn" onclick="closeChat()" title="关闭">×</button>
+            </div>
+        </div>
+
+        <!-- 消息区域 -->
+        <div class="chat-messages" id="chatMessages">
+            <div class="welcome-area">
+                <div class="welcome-icon">✧</div>
+                <p class="welcome-text" id="greetingText">你好呀！我是琪亚娜，有什么想聊的？</p>
+            </div>
+        </div>
+
+        <!-- 输入区域 -->
+        <div class="chat-input-area">
+            <div class="input-wrapper">
+                <button class="input-btn voice-btn" id="voiceBtn" onclick="toggleVoiceInput()" title="语音输入">🎤</button>
+                <input type="text" id="messageInput" placeholder="输入消息..." onkeydown="handleKeyPress(event)">
+                <button class="input-btn send-btn" id="sendBtn" onclick="sendMessage()" title="发送">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 语音状态提示 -->
+    <div class="voice-indicator" id="voiceIndicator">
+        <div class="voice-waves">
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <span class="voice-label">正在聆听...</span>
+    </div>
+
+    <script src="/static/js/floating-chat.js"></script>
+</body>
+</html>

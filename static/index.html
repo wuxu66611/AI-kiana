@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>琪亚娜·卡斯兰娜 AI</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1>Kiana AI</h1>
+            </div>
+            <button class="btn-new-chat" onclick="createNewSession()">
+                <span class="icon">+</span> 新对话
+            </button>
+            <div class="session-list" id="sessionList"></div>
+            <div class="sidebar-footer">
+                <button class="btn-character" onclick="showCharacterPanel()">角色管理</button>
+                <button class="btn-training" onclick="exportTrainingData()">导出数据</button>
+            </div>
+        </aside>
+        <main class="chat-main">
+            <header class="chat-header">
+                <div class="character-info">
+                    <div class="avatar" id="chatAvatar">
+                        <span class="avatar-text">K</span>
+                    </div>
+                    <div class="info">
+                        <h2 id="characterName">琪亚娜·卡斯兰娜</h2>
+                        <p class="status" id="chatStatus">在线</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-icon" onclick="toggleVoice()" id="voiceBtn" title="语音开关">🔊</button>
+                    <button class="btn-icon" onclick="clearCurrentSession()" title="清空对话">🗑️</button>
+                    <button class="btn-icon" onclick="cloneCurrentCharacter()" title="克隆角色">📋</button>
+                </div>
+            </header>
+            <div class="messages-container" id="messagesContainer">
+                <div class="welcome-message" id="welcomeMessage">
+                    <div class="welcome-avatar">K</div>
+                    <div class="welcome-text">
+                        <h3>你好呀！</h3>
+                        <p id="greetingText">我是琪亚娜·卡斯兰娜，有什么事尽管找我吧！</p>
+                    </div>
+                </div>
+            </div>
+            <div class="input-container">
+                <div class="input-box">
+                    <button class="btn-voice-input" id="voiceInputBtn" onclick="startVoiceInput()" title="语音输入">🎤</button>
+                    <textarea id="messageInput" placeholder="输入消息..." rows="1"></textarea>
+                    <button class="btn-send" id="sendBtn" onclick="sendMessage()">
+                        <span class="send-icon">➤</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <div class="modal" id="characterModal">
+        <div class="modal-content">
+            <h3>角色管理</h3>
+            <div class="character-list" id="characterList"></div>
+            <button class="btn-close" onclick="closeCharacterPanel()">关闭</button>
+        </div>
+    </div>
+    <audio id="audioPlayer" style="display: none;"></audio>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
